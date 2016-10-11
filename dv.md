@@ -1,1 +1,0 @@
-[sf](https://github.com/Ericakwon/Languages_Erica/wiki/Response-to-the-exhibition-Take-me-at-Jewish-Museum)
