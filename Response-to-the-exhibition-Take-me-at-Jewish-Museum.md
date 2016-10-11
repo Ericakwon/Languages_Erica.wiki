@@ -1,4 +1,4 @@
-[sdsd](https://github.com/Ericakwon/Languages_Erica/wiki)Dawon Erica Kwon
+Dawon Erica Kwon
 
 Professor Allison Berkoy
 
