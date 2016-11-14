@@ -43,6 +43,6 @@ November 9-16 : make interactive visual images on processing. Learn how to use d
 
 November 16-30 : learn how to use Arduino Sound sensor. Refine the first demo and connect the demo with Arduino.
 
-November 30- December 7 : get feedback and refine the final work.
+November 30- December 7 : get feedback and refine the final work. + make the box fabrication
 
 December 7 : final exhibition
