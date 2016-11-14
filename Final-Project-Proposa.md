@@ -29,8 +29,11 @@ I know how to use arduino and processing and also know distance sensor
 ###What skills and techniques do I need to research and learn
 
 I should learn and research
+
 1. How to connect the processing and Arduino exactly
+
 2. How to use Sound sensor
+
 3. Know exactly Distance sensors
 
 
