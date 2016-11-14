@@ -1,3 +1,5 @@
 Welcome to the Languages_Erica wiki!
 
 **[Show review of Jewish Museum](https://github.com/Ericakwon/Languages_Erica/wiki/Response-to-the-exhibition-Take-me-at-Jewish-Museum)**
+
+**[Final Project Proposal](https://github.com/Ericakwon/Languages_Erica/wiki/Final-Project-Proposal)**
