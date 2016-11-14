@@ -5,7 +5,7 @@ Description
 This is an interactive installation with video. To complete this work, people should participate together and when two or three people do it together, they can complete work by combining music with visual real-time images. 
 The reason why do this work is that nowadays, Lots of people have become selfish and do not want to be involved in happens with other people. People have forgotten teamwork in their lives. So through this work, I want people to realize and feel happy when they do something with strangers or their relationships.
 
-Firstly, there is a box which is connected with Arduino sensor. people stand each three faces of a box. Each side of the box has a distance sensor and different sources such as music and visual images. When people be close to the box, sounds will be changed to the other one and visual images will move or change speed. Without a  person who stands in front of music side, sounds will not be turned on and without someone at visual side, any images will appear on the screen. 
+Firstly, there is a 30*30 size box which is connected with Arduino sensor. People can stand each three side of a box. Each side of the box has a distance sensor and different sources such as music and visual images. When people be closer to the box, sounds will be changed to the other one and size, color, speed or amount will be altered according to participants' distance. Without a  person who stands in front of music side, sounds will not be turned on and without someone at visual side, any images will appear on the screen. So when two or three people take part in this project, it will be completed. 
 
 ###Media
 
