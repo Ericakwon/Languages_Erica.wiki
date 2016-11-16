@@ -1,4 +1,5 @@
-Quantum Space. 
+###Quantum Space. 
+
 Interactive video room/installation.
 Life Zone exhibition at M'ARS Gallery, Moscow.
 https://vimeo.com/120944206
@@ -8,7 +9,8 @@ Abstract visualizations generated real-time from all movements
 of participants and from some automated parameters
 
 
-Interactive Installation
+###Interactive Installation
+
 NOTA BENE Visual
 https://vimeo.com/43257999
 
