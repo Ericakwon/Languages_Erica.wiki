@@ -1,3 +1,10 @@
+
+###Starfield
+https://vimeo.com/36892768
+
+Starfield is an installation where a swing is used to create a large interactive starry sky.
+With a Kinect installed behind the swing and a video projector, the software creates a galaxy of stars in which the user wanders with the rhythm of his swing.
+
 ###Quantum Space. 
 
 Interactive video room/installation.
