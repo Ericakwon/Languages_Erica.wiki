@@ -1,6 +1,6 @@
 ##Live in the dark
 
-Description  
+###Description  
 
 This is a game so people can make trees grow up!  There is a dark world.  Butterflies, birds and all 
 kinds of animals are living and moving in the dark. Normally, a tree is growing under the sun and it needs a water 
