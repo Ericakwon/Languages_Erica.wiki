@@ -4,7 +4,7 @@ Welcome to the Languages_Erica wiki!
 
 **[#2 Show review of Whitney Museum](https://github.com/Ericakwon/Languages_Erica/wiki/Response-to-the-exhibition-Dreamlands:Immersive-Cinema-and-Art-at-Whitney-Museum)**
 
-**[Final Project Proposal](https://github.com/Ericakwon/Languages_Erica/wiki/Final-Project-Proposal)**
+**[Final Project Proposal+ revision](https://github.com/Ericakwon/Languages_Erica/wiki/Final-Project-Proposal---revision)**
 
 **[Inspiration](https://github.com/Ericakwon/Languages_Erica/wiki/Inspiration)**
 
