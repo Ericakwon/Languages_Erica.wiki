@@ -1,8 +1,8 @@
 Welcome to the Languages_Erica wiki!
 
-**[First Show review of Jewish Museum](https://github.com/Ericakwon/Languages_Erica/wiki/Response-to-the-exhibition-Take-me-at-Jewish-Museum)**
+**[#1 Show review of Jewish Museum](https://github.com/Ericakwon/Languages_Erica/wiki/Response-to-the-exhibition-Take-me-at-Jewish-Museum)**
 
-**[Second Show review of Whitney Museum](https://github.com/Ericakwon/Languages_Erica/wiki/Response-to-the-exhibition-Dreamlands:Immersive-Cinema-and-Art-at-Whitney-Museum)**
+**[#2 Show review of Whitney Museum](https://github.com/Ericakwon/Languages_Erica/wiki/Response-to-the-exhibition-Dreamlands:Immersive-Cinema-and-Art-at-Whitney-Museum)**
 
 **[Final Project Proposal](https://github.com/Ericakwon/Languages_Erica/wiki/Final-Project-Proposal)**
 
