@@ -13,7 +13,7 @@ https://github.com/Ericakwon/Languages_Erica/tree/master/Final_The_Dark_World_Er
 ### A link to images and video
 
 Images : 
-video  : https://vimeo.com/195357698
+**[video link](https://vimeo.com/195357698)**
 
 ###Evaluation 
 
