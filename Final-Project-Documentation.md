@@ -1,3 +1,10 @@
+_#The Dark World_
+
+Screen Game
+
+Arduino, Processing, Projector, Pushbuttons
+
+
 ###Description 
 
 The dark world is an Installation game. This world is a different planet or a different world. Those means that this world is not a real and based on imagination. In the universe, there are a number of planets, but we don’t know what kinds of creatures and what kinds of the system they have. This dark world is an unknown world. People have curious about the universe and creatures living in the wide universe. Also, people have never seen the trees which grow up in the dark. This dark world is made to permit people to experience an unknown and new world ! :) This world has the same systems and elements as trees in the Earth. Trees need a water and light but they grow up in the dark. When people click the light and water button, trees grow up faster and like our normal trees, too many water and light are poison. When people play the game, they can feel that they are in this world and experience different systems, different creatures by controlling game.
@@ -8,11 +15,12 @@ People can press three buttons. One if a water button, another one is a light bu
 
 ### A link to the code 
 
-https://github.com/Ericakwon/Languages_Erica/tree/master/Final_The_Dark_World_EricaKwon
+**[Code link](https://github.com/Ericakwon/Languages_Erica/tree/master/Final_The_Dark_World_EricaKwon)**
 
 ### A link to images and video
 
 Images : 
+
 **[video link](https://vimeo.com/195357698)**
 
 ###Evaluation 
