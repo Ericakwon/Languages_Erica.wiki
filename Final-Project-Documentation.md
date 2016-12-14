@@ -19,7 +19,7 @@ People can press three buttons. One if a water button, another one is a light bu
 
 ### A link to images and video
 
-**[Image link](https://www.behance.net/gallery/46294583/interactive-art-game)**
+**[Image link](https://9105erica.myportfolio.com/interactive-art-game)**
 
 **[video link](https://vimeo.com/195357698)**
 
