@@ -15,7 +15,7 @@ People can press three buttons. One if a water button, another one is a light bu
 
 ### A link to the code 
 
-**[Code link](https://github.com/Ericakwon/Languages_Erica/tree/master/Final_The_Dark_World_EricaKwon)**
+**[Code link](https://github.com/Ericakwon/Languages_Erica/tree/master/Final_demo2_The_Dark_World_EricaKwon/Processing/Final_demo2_The_Dark_World_EricaKwon)**
 
 ### A link to images and video
 
